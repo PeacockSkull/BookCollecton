@@ -1,8 +1,16 @@
 {
   "version": 2,
-  "dgSpecHash": "DE6+p1mE3A5l25DRM6NMpz7IVpBiQKkgZb7NnDMsharbrPtcakOswe25RD6opxtBu1Kx38bptXO3Z1MgHyS2ug==",
+  "dgSpecHash": "1nbfeoJ4VeQJFnL4rMy4aVklq+N+sC8+R1BMrxPUi9wjyHwRCc76x9qGw+hMwYa4VWhB3jEK60UIvjX+oC9EuA==",
   "success": true,
   "projectFilePath": "C:\\Users\\Home\\BookCollection\\BookCollection.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\Home\\.nuget\\packages\\microsoft.data.sqlite\\10.0.9\\microsoft.data.sqlite.10.0.9.nupkg.sha512",
+    "C:\\Users\\Home\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.9\\microsoft.data.sqlite.core.10.0.9.nupkg.sha512",
+    "C:\\Users\\Home\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.11\\sqlitepclraw.bundle_e_sqlite3.2.1.11.nupkg.sha512",
+    "C:\\Users\\Home\\.nuget\\packages\\sqlitepclraw.core\\2.1.11\\sqlitepclraw.core.2.1.11.nupkg.sha512",
+    "C:\\Users\\Home\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.11\\sqlitepclraw.lib.e_sqlite3.2.1.11.nupkg.sha512",
+    "C:\\Users\\Home\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.11\\sqlitepclraw.provider.e_sqlite3.2.1.11.nupkg.sha512",
+    "C:\\Users\\Home\\.nuget\\packages\\system.memory\\4.5.3\\system.memory.4.5.3.nupkg.sha512"
+  ],
   "logs": []
 }
